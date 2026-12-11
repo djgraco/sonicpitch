@@ -1,38 +1,11 @@
 # Global Sonic Pitch
 
-Global Sonic Pitch umožňuje znížiť alebo zvýšiť výšku hlasu NVDA pomocou
-zvukovej knižnice Sonic. Pridáva samostatné nastavenie **Sonic pitch**, nezávislé
-od ovládania **Výška** v syntetizéri. Môžete tak upraviť znenie hlasu bez zmeny
-nastavenej rýchlosti reči.
+Global Sonic Pitch pridáva do NVDA nastavenie **Sonic pitch**. Umožňuje
+znížiť alebo zvýšiť výšku hlasu bez zmeny nastavenej rýchlosti reči. Funguje
+nezávisle od nastavenia **Výška** v samotnom syntetizéri.
 
-Doplnok spracúva reč vytvorenú podporovaným syntetizérom. Naďalej používate
-svoj pôvodný syntetizér a hlas. Spracovanie je predvolene vypnuté.
-
-## Požiadavky a kompatibilita
-
-Aktuálne vyhlásenie o kompatibilite zahŕňa NVDA od verzie 2025.1, naposledy
-testované s verziou 2026.1.1. Nepotvrdzuje kompatibilitu s budúcimi verziami
-NVDA. Doplnok obsahuje knižnice Sonic pre 32-bitové aj 64-bitové NVDA.
-
-Podporované sú napríklad eSpeak NG, OneCore, RHVoice a 64-bitové SAPI5, ak
-reč prechádza podporovaným zvukovým výstupom NVDA. Podporované sú aj štandardné
-32-bitové SAPI5 a SAPI4 v 64-bitovom NVDA. **SAPI4 vyžaduje zvukový výstup
-WASAPI v NVDA; starší zvukový výstup SAPI4 sa nespracúva.**
-
-Iné syntetizéry môžu fungovať, ak používajú kompatibilný výstup reči NVDA.
-
-Ak používate hardvérový syntetizér reči, Sonic pitch jeho reč nespracúva,
-pretože zvuk vzniká v samotnom zariadení.
-
-Doplnok nemení zvuk iných aplikácií ani zvuky NVDA, ktoré nie sú rečou.
-Neregistruje ďalšie hlasy SAPI.
-
-## Inštalácia
-
-Nainštalujte **Global Sonic Pitch** z obchodu s doplnkami NVDA. Prípadne
-stiahnite súbor `.nvda-addon` s číslom verzie v názve zo stránky
-[vydaní projektu](https://github.com/djgraco/sonicpitch/releases) a použite
-možnosť inštalácie doplnku zo súboru v NVDA. Po výzve reštartujte NVDA.
+Naďalej používate svoj pôvodný syntetizér a hlas. Spracovanie je predvolene
+vypnuté.
 
 ## Prvé použitie
 
@@ -101,7 +74,7 @@ Zmeny v nastaveniach hlasu si môžete vypočuť. **OK** alebo **Použiť** ich
 uloží, **Zrušiť** alebo **Escape** zahodí zmeny od posledného uloženia v tomto
 okne. Zmeny v kruhu nastavení syntetizéra a pomocou priradených gest sa
 ukladajú okamžite. Počas reči sa zmena výšky alebo kvality môže prejaviť až
-pri najbližšej bezpečnej hranici spracovania reči.
+pri ďalšej časti výpovede.
 
 ## Vstupné gestá
 
@@ -116,6 +89,21 @@ Môžete priradiť gestá k príkazom, ktoré:
 
 Predvolene nie sú priradené žiadne gestá. Účinok zmeny o 5 závisí od zvoleného
 rozsahu výšky.
+
+## Podporované syntetizéry
+
+Podporované sú napríklad eSpeak NG, OneCore, RHVoice a 64-bitové SAPI5, ak
+reč prechádza podporovaným zvukovým výstupom NVDA. Podporované sú aj štandardné
+32-bitové SAPI5 a SAPI4 v 64-bitovom NVDA. **SAPI4 vyžaduje zvukový výstup
+WASAPI v NVDA; starší zvukový výstup SAPI4 sa nespracúva.**
+
+Iné syntetizéry môžu fungovať, ak používajú kompatibilný výstup reči NVDA.
+
+Ak používate hardvérový syntetizér reči, Sonic pitch jeho reč nespracúva,
+pretože zvuk vzniká v samotnom zariadení.
+
+Doplnok nemení zvuk iných aplikácií ani zvuky NVDA, ktoré nie sú rečou.
+Neregistruje ďalšie hlasy SAPI.
 
 ## Riešenie problémov
 
@@ -153,14 +141,4 @@ Problémy hláste v [systéme hlásení](https://github.com/djgraco/sonicpitch/i
 
 Tlačidlo **Podporiť autora** a príslušný príkaz otvoria stránku
 [buycoffee.to/kazimierz-parzych](https://buycoffee.to/kazimierz-parzych).
-Počas inštalácie alebo aktualizácie sa môže zobraziť aj voliteľná otázka
-o podpore. **Áno** otvorí túto stránku, **Nie** pokračuje v inštalácii.
 Podpora je dobrovoľná a nie je potrebná na používanie žiadnej funkcie.
-
-## Licencia
-
-Zdrojový kód doplnku je dostupný pod licenciou GNU GPL verzie 2 alebo novšej.
-Balík obsahuje jej text v súbore `COPYING.txt`. Pribalené knižnice DLL Sonic
-sú pod licenciou Apache 2.0, ktorej text je v súbore
-`globalPlugins/sonicPitchNative/LICENSE-Sonic.txt`. Pozrite si aj
-`THIRD_PARTY_NOTICES.txt` v balíku.

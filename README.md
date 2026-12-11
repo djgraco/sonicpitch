@@ -20,6 +20,12 @@ The add-on works with supported NVDA speech output, including eSpeak NG,
 OneCore, RHVoice and supported SAPI configurations. Compatibility depends on
 how the synthesizer sends audio to NVDA; see the [user guide](addon/doc/en/readme.md).
 
+## Compatibility
+
+The current compatibility declaration is NVDA 2025.1 or later, last tested with
+NVDA 2026.1.1. This declaration does not confirm compatibility with future NVDA
+versions. The add-on includes Sonic libraries for 32-bit and 64-bit NVDA.
+
 ## Installation and first use
 
 Install **Global Sonic Pitch** from NVDA's Add-on Store, or download

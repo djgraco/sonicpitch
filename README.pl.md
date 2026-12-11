@@ -21,6 +21,12 @@ Dodatek obsługuje m.in. eSpeak NG, OneCore, RHVoice oraz obsługiwane
 konfiguracje SAPI. Zgodność zależy od sposobu przekazywania dźwięku przez
 syntezator; szczegóły znajdziesz w [instrukcji](addon/doc/pl/readme.md).
 
+## Zgodność
+
+Obecna deklaracja zgodności obejmuje NVDA od wersji 2025.1, z ostatnią
+przetestowaną wersją 2026.1.1. Nie stanowi to potwierdzenia zgodności z przyszłymi
+wersjami NVDA. Dodatek zawiera biblioteki Sonic dla NVDA 32- i 64-bitowego.
+
 ## Instalacja i pierwsze uruchomienie
 
 Zainstaluj **Global Sonic Pitch** ze sklepu dodatków NVDA albo pobierz plik

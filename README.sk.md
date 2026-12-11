@@ -21,6 +21,12 @@ Doplnok podporuje napríklad eSpeak NG, OneCore, RHVoice a podporované
 konfigurácie SAPI. Kompatibilita závisí od spôsobu, akým syntetizér odovzdáva
 zvuk NVDA; podrobnosti nájdete v [používateľskej príručke](addon/doc/sk/readme.md).
 
+## Kompatibilita
+
+Aktuálne vyhlásenie o kompatibilite zahŕňa NVDA od verzie 2025.1, naposledy
+testované s verziou 2026.1.1. Nepotvrdzuje kompatibilitu s budúcimi verziami
+NVDA. Doplnok obsahuje knižnice Sonic pre 32-bitové aj 64-bitové NVDA.
+
 ## Inštalácia a prvé použitie
 
 Nainštalujte **Global Sonic Pitch** z obchodu s doplnkami NVDA alebo stiahnite

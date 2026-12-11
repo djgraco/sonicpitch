@@ -1,40 +1,11 @@
 # Global Sonic Pitch
 
-Global Sonic Pitch pozwala obniżać i podwyższać głos NVDA za pomocą biblioteki
-dźwiękowej Sonic. Dodaje osobne ustawienie **Sonic pitch**, niezależne od
-regulacji **Wysokość** w syntezatorze. Dzięki temu możesz dostosować brzmienie
-głosu bez zmieniania ustawionej szybkości mowy.
+Global Sonic Pitch dodaje do NVDA regulację **Sonic pitch**. Pozwala obniżać
+i podwyższać głos bez zmieniania ustawionej szybkości mowy. Działa niezależnie
+od ustawienia **Wysokość** w samym syntezatorze.
 
-Dodatek przetwarza mowę wytworzoną przez obsługiwany syntezator. Nadal
-korzystasz ze swojego dotychczasowego syntezatora i głosu. Przetwarzanie jest
-domyślnie wyłączone.
-
-## Wymagania i zgodność
-
-Obecna deklaracja zgodności obejmuje NVDA od wersji 2025.1, z ostatnią
-przetestowaną wersją 2026.1.1. Nie stanowi to potwierdzenia zgodności z przyszłymi
-wersjami NVDA. Dodatek zawiera biblioteki Sonic dla NVDA 32- i 64-bitowego.
-
-Obsługiwane są m.in. eSpeak NG, OneCore, RHVoice i SAPI5 64-bit, gdy mowa
-trafia do obsługiwanego wyjścia dźwięku NVDA. Dodatek obsługuje też standardowe
-32-bitowe SAPI5 i SAPI4 w NVDA 64-bitowym. **SAPI4 wymaga wyjścia dźwięku
-WASAPI w NVDA; starsze wyjście dźwięku SAPI4 nie jest przetwarzane.**
-
-Inne syntezatory mogą działać, jeśli korzystają ze zgodnego wyjścia mowy NVDA.
-
-Jeśli używasz syntezatora sprzętowego, Sonic pitch nie przetwarza jego mowy,
-ponieważ dźwięk powstaje w samym urządzeniu.
-
-Dodatek nie zmienia dźwięku innych aplikacji ani dźwięków NVDA innych niż mowa.
-Nie rejestruje również dodatkowych głosów SAPI.
-
-## Instalacja
-
-Zainstaluj **Global Sonic Pitch** ze sklepu dodatków NVDA. Możesz też pobrać
-plik `.nvda-addon` z numerem wersji w nazwie ze strony
-[wydań projektu](https://github.com/djgraco/sonicpitch/releases) i skorzystać
-z opcji instalowania dodatku z pliku w NVDA. Uruchom ponownie NVDA, gdy
-pojawi się odpowiedni komunikat.
+Nadal korzystasz ze swojego dotychczasowego syntezatora i głosu.
+Przetwarzanie jest domyślnie wyłączone.
 
 ## Pierwsze uruchomienie
 
@@ -105,7 +76,7 @@ Zmiany w ustawieniach głosu można odsłuchiwać. **OK** lub **Zastosuj** zapis
 je, a **Anuluj** lub **Escape** odrzuca zmiany wprowadzone od ostatniego zapisu
 w tym oknie. Zmiany w pierścieniu ustawień syntezatora i za pomocą przypisanych
 gestów są zapisywane od razu. Podczas wypowiedzi zmiana wysokości lub jakości
-może zacząć działać dopiero przy najbliższej bezpiecznej granicy przetwarzania mowy.
+może zacząć działać dopiero w kolejnej części wypowiedzi.
 
 ## Zdarzenia wejścia
 
@@ -120,6 +91,21 @@ Możesz przypisać gesty do poleceń, które:
 
 Domyślnie żaden gest nie jest przypisany. Efekt zmiany o 5 zależy od wybranego
 zakresu wysokości.
+
+## Obsługiwane syntezatory
+
+Obsługiwane są m.in. eSpeak NG, OneCore, RHVoice i SAPI5 64-bit, gdy mowa
+trafia do obsługiwanego wyjścia dźwięku NVDA. Dodatek obsługuje też standardowe
+32-bitowe SAPI5 i SAPI4 w NVDA 64-bitowym. **SAPI4 wymaga wyjścia dźwięku
+WASAPI w NVDA; starsze wyjście dźwięku SAPI4 nie jest przetwarzane.**
+
+Inne syntezatory mogą działać, jeśli korzystają ze zgodnego wyjścia mowy NVDA.
+
+Jeśli używasz syntezatora sprzętowego, Sonic pitch nie przetwarza jego mowy,
+ponieważ dźwięk powstaje w samym urządzeniu.
+
+Dodatek nie zmienia dźwięku innych aplikacji ani dźwięków NVDA innych niż mowa.
+Nie rejestruje również dodatkowych głosów SAPI.
 
 ## Rozwiązywanie problemów
 
@@ -159,14 +145,4 @@ treści. Problemy zgłaszaj w [systemie zgłoszeń](https://github.com/djgraco/s
 
 Przycisk **Wesprzyj autora** i odpowiadające mu polecenie otwierają stronę
 [buycoffee.to/kazimierz-parzych](https://buycoffee.to/kazimierz-parzych).
-Podczas instalacji lub aktualizacji może też pojawić się opcjonalne pytanie
-o wsparcie. **Tak** otwiera tę stronę, a **Nie** kontynuuje instalację.
 Wsparcie jest dobrowolne i nie jest wymagane do korzystania z żadnej funkcji.
-
-## Licencja
-
-Kod dodatku jest dostępny na licencji GNU GPL w wersji 2 lub nowszej.
-Pakiet zawiera jej tekst w pliku `COPYING.txt`. Dołączone biblioteki DLL Sonic
-są objęte licencją Apache 2.0, której tekst znajduje się w pliku
-`globalPlugins/sonicPitchNative/LICENSE-Sonic.txt`. Zobacz również
-`THIRD_PARTY_NOTICES.txt` w pakiecie.
